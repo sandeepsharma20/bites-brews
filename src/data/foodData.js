@@ -1,0 +1,217 @@
+export const foodData = [
+  // STARTERS
+  {
+    id: 'starter-1',
+    name: 'Crispy Avocado Crostini',
+    description: 'Toasted sourdough topped with creamy crushed avocado, heirloom cherry tomatoes, dynamic microgreens, and a drizzle of aged balsamic glaze.',
+    price: 12.99,
+    category: 'starters',
+    type: 'veg',
+    image: 'https://images.unsplash.com/photo-1541532713592-79a0317b6b77?auto=format&fit=crop&w=600&q=80',
+    rating: 4.8,
+    reviews: 142,
+    featured: true,
+    prepTime: '10 mins'
+  },
+  {
+    id: 'starter-2',
+    name: 'Garlic Butter Prawns',
+    description: 'Sizzling tiger prawns cooked in a rich, velvety emulsion of wild garlic, churned French butter, fresh parsley, and a splash of dry white wine. Served with crusty baguette.',
+    price: 16.99,
+    category: 'starters',
+    type: 'non-veg',
+    image: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=600&q=80',
+    rating: 4.9,
+    reviews: 215,
+    featured: true,
+    prepTime: '12 mins'
+  },
+  {
+    id: 'starter-3',
+    name: 'Artisanal Stuffed Mushrooms',
+    description: 'Plump cremini mushroom caps filled with creamy ricotta, baby spinach, roasted garlic, and a crunchy parmesan-herb crust.',
+    price: 11.49,
+    category: 'starters',
+    type: 'veg',
+    image: 'https://images.unsplash.com/photo-1534482421-64566f976cfa?auto=format&fit=crop&w=600&q=80',
+    rating: 4.6,
+    reviews: 89,
+    featured: false,
+    prepTime: '15 mins'
+  },
+  {
+    id: 'starter-4',
+    name: 'Tender Glazed Chicken Skewers',
+    description: 'Charbroiled chicken tenders glazed in our signature house-made sweet chili and sesame soy reduction, garnished with toasted sesame seeds and fresh scallions.',
+    price: 13.99,
+    category: 'starters',
+    type: 'non-veg',
+    image: 'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=600&q=80',
+    rating: 4.7,
+    reviews: 164,
+    featured: false,
+    prepTime: '15 mins'
+  },
+
+  // MAINS
+  {
+    id: 'main-1',
+    name: 'Truffle Mushroom Risotto',
+    description: 'Slow-simmered Arborio rice with a rich assortment of wild porcini mushrooms, finished with genuine black truffle oil, fresh herbs, and shavings of 24-month Parmigiano-Reggiano.',
+    price: 24.99,
+    category: 'mains',
+    type: 'veg',
+    image: 'https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=600&q=80',
+    rating: 4.9,
+    reviews: 312,
+    featured: true,
+    prepTime: '20 mins'
+  },
+  {
+    id: 'main-2',
+    name: 'Slow-Cooked Rosemary Lamb Chops',
+    description: 'Premium grass-fed lamb chops crusted with fresh rosemary and garlic, seared perfectly medium-rare. Served over sweet potato purée and buttered asparagus.',
+    price: 32.99,
+    category: 'mains',
+    type: 'non-veg',
+    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80',
+    rating: 5.0,
+    reviews: 198,
+    featured: true,
+    prepTime: '25 mins'
+  },
+  {
+    id: 'main-3',
+    name: 'Butter Chicken Royale',
+    description: 'Tender tandoori-grilled chicken tikka folded into a luscious, mildly spiced tomato, butter, and cashew nut gravy. Served with organic basmati rice or hot butter garlic naan.',
+    price: 21.99,
+    category: 'mains',
+    type: 'non-veg',
+    image: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=600&q=80',
+    rating: 4.9,
+    reviews: 457,
+    featured: true,
+    prepTime: '18 mins'
+  },
+  {
+    id: 'main-4',
+    name: 'Gourmet Wood-Fired Margherita',
+    description: 'Traditional Neapolitan-style sourdough crust topped with artisanal San Marzano tomato sauce, fresh buffalo mozzarella, fragrant sweet basil leaves, and cold-pressed extra virgin olive oil.',
+    price: 17.99,
+    category: 'mains',
+    type: 'veg',
+    image: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80',
+    rating: 4.8,
+    reviews: 284,
+    featured: false,
+    prepTime: '12 mins'
+  },
+  {
+    id: 'main-5',
+    name: 'Pan-Seared Atlantic Salmon',
+    description: 'Crisp-skinned Atlantic salmon fillet resting on a bed of sautéed quinoa and baby spinach, finished with a bright and refreshing citrus-dill butter cream sauce.',
+    price: 27.99,
+    category: 'mains',
+    type: 'non-veg',
+    image: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=600&q=80',
+    rating: 4.7,
+    reviews: 173,
+    featured: false,
+    prepTime: '22 mins'
+  },
+  {
+    id: 'main-6',
+    name: 'Garden Harvest Gnocchi',
+    description: 'Pillow-soft potato gnocchi tossed with roasted butternut squash, sage, caramelized onions, toasted pine nuts, and a light sage-infused brown butter.',
+    price: 19.99,
+    category: 'mains',
+    type: 'veg',
+    image: 'https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80',
+    rating: 4.5,
+    reviews: 95,
+    featured: false,
+    prepTime: '15 mins'
+  },
+
+  // DESSERTS
+  {
+    id: 'dessert-1',
+    name: 'Molten Chocolate Lava Cake',
+    description: 'Decadent dark chocolate cake with a warm, oozing liquid chocolate center. Served alongside a scoop of Madagascar bourbon vanilla bean gelato.',
+    price: 9.99,
+    category: 'desserts',
+    type: 'veg',
+    image: 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80',
+    rating: 4.9,
+    reviews: 326,
+    featured: true,
+    prepTime: '10 mins'
+  },
+  {
+    id: 'dessert-2',
+    name: 'Tiramisu Classico',
+    description: 'Layers of espresso-soaked ladyfingers and whipped mascarpone cream, delicately dusted with premium dark Dutch cocoa powder.',
+    price: 8.99,
+    category: 'desserts',
+    type: 'veg',
+    image: 'https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=600&q=80',
+    rating: 4.8,
+    reviews: 189,
+    featured: false,
+    prepTime: '8 mins'
+  },
+  {
+    id: 'dessert-3',
+    name: 'Mango Passion Fruit Panna Cotta',
+    description: 'Silky cream jelly infused with real vanilla bean, topped with a tangy and tropical fresh mango and passion fruit coulis.',
+    price: 9.49,
+    category: 'desserts',
+    type: 'veg',
+    image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80',
+    rating: 4.7,
+    reviews: 112,
+    featured: false,
+    prepTime: '8 mins'
+  },
+
+  // BEVERAGES
+  {
+    id: 'drink-1',
+    name: 'Wild Berry Mojito',
+    description: 'A refreshing muddle of fresh mint leaves, lime wedges, organic wild blackberries and raspberries, topped with sparkling water and crushed ice.',
+    price: 6.99,
+    category: 'beverages',
+    type: 'veg',
+    image: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80',
+    rating: 4.8,
+    reviews: 245,
+    featured: true,
+    prepTime: '5 mins'
+  },
+  {
+    id: 'drink-2',
+    name: 'Espresso Tonic Brew',
+    description: 'A double shot of our specialty single-origin roasted espresso poured over chilled artisanal tonic water, complete with a slice of fresh orange.',
+    price: 5.99,
+    category: 'beverages',
+    type: 'veg',
+    image: 'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=600&q=80',
+    rating: 4.6,
+    reviews: 78,
+    featured: false,
+    prepTime: '5 mins'
+  },
+  {
+    id: 'drink-3',
+    name: 'Hibiscus Iced Herbal Tea',
+    description: 'Tart and floral Egyptian hibiscus flowers brewed and sweetened with organic agave nectar, served cold with fresh lemon slices and mint.',
+    price: 5.49,
+    category: 'beverages',
+    type: 'veg',
+    image: 'https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=600&q=80',
+    rating: 4.7,
+    reviews: 134,
+    featured: false,
+    prepTime: '5 mins'
+  }
+];
